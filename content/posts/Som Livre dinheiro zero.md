@@ -1,10 +1,10 @@
 +++
 date = '2026-12-02T07:24:31-03:00'
-draft = false
+draft = true
 title = 'Som Livre Dinheiro Zero'
 +++
 
-
+![som](https://static2.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/13/c5/Sb8KUAjQ.gif)
 Esses dias do nada meu telefone toca. MEU TELEFONE TOCA. Sim. E era alguém de verdade. Não era aquela ligação que ninguém  atende só pra ouvir sua voz. Não era propaganda de empresa telefônica como é mais comum. Não era. Era uma pessoa. E ela queria falar comigo. 
 
 - De Leve ? 
