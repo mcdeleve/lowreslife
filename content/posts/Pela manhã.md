@@ -7,7 +7,7 @@ title = 'Pela Manhã'
 ![bdia](https://static2.klipy.com/ii/4493325008d34b7bf8cd6813cd5c1619/ba/c4/yJjtJj6kbm2uH.gif)
 Nem sempre foi tão cedo, mas eu gosto de acordar cedo. Cedo, cedo. 
 
-Não é cedo 8h kk. Já até foi. Quando eu era jovem. Eu sempre fui jovem meio velho, ou seja, eu preferia dormir cedo e acordar cedo.
+Não é cedo 8h kk. ~Já até foi. Quando eu era jovem.~ (Mentira, nunca foi. Primeiro que eu acordava cedo por que ia pra escola, segundo que meu tarde, mesmo no fim de semana era coisa de 6h, no máááááximo 7h.)  Eu sempre fui jovem meio velho, ou seja, eu preferia dormir cedo e acordar cedo.
 
 Claro que eu também saía, ia pra madrugada. Até ia. Não era o meu forte, mas ia. Não era minha preferência mas ia.
 
