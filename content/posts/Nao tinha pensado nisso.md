@@ -1,5 +1,5 @@
 +++
-date = '2026-12-06T06:58:13-03:00'
+date = '2026-12-10T06:58:13-03:00'
 draft = false
 title = 'Minha vida não se importa com meus planos'
 +++
