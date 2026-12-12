@@ -40,4 +40,6 @@ Aí cai naquele reels/meme que fala _“decidi postar meu conteúdo na internet�
 
 Na moral, tem gente que perde a linha, age que nem criança e ainda acha que eu sou pai e mãe e tenho que aturar criancice. 
 
-Por favor, melhorem. 
+Por favor, melhorem.
+
+![coyote](images/coyote1.png)
