@@ -4,7 +4,7 @@ draft = false
 title = 'Ai Nao Da'
 +++
 
-![vc q eh foda](/images/fodaaa2.gif)
+![vc q eh foda](https://i.ibb.co/PvnYD2S4/fodaaa2.gif)
 
 Ontem, eu estava experimentando uma nova ferramenta de I.A. Do Google, que permite construir vídeos com imagens e alguns poucos comandos de direcionamento. Fiz alguns experimentos e me espantei com a facilidade e resultado do que eles estão entregando. Eu já faço uso das ferramentas de criação sintética por computador há alguns anos, antes mesmo da popularização dela. Vi o rápido desenvolvimento da ferramenta a ponto de estar em um app de celular e entregar 10 segundo de vídeo assim, com um estalo de dedos. Já usei com imagens, vídeos e até em música, no meu último disco. 
 
@@ -42,4 +42,4 @@ Na moral, tem gente que perde a linha, age que nem criança e ainda acha que eu 
 
 Por favor, melhorem.
 
-![coyote](images/coyote1.png)
+![coyote](https://i.ibb.co/JWSKVNvT/coyote1.png)
