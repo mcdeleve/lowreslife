@@ -1,7 +1,7 @@
 +++
 date = '2026-12-12T04:48:33-03:00'
 draft = false
-title = 'A.I. Nao Da'
+title = 'A.I. não dá'
 +++
 
 ![vc q eh foda](https://i.ibb.co/PvnYD2S4/fodaaa2.gif)
