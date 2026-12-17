@@ -28,3 +28,5 @@ Coloquei uns CDs pra ouvir também. Há tempos não ouvia um disco inteiro, com 
 A qualidade do DVD, em is, não é tão alta quanto minha memória tinha. Nunca vi um bluray, mas consigo entender o por que dele existir. O DVD realmente fica faltando uma qualidade a mais se não for a mesma TV que eu tinha na época, a 3x4 de tubo. A minha hoje é uma flat da SONY - que nem é nova kk, não é mesmo! - e nem assim a qualidade é a melhor possível. Tive muita curiosidade de ver o bluray por que acho que nunca vi. 
 
 A minha pira agora é ouvir os CDs. Comprei uns um tempinho atrás achando que nunca ia ouví-los mas queria tê-los. Bem, a oportunidade chegou. 
+
+![cd](https://i.ibb.co/Xfz91ZNk/Screenshot-2026-09-08-at-11-02-26-3-Instagram.png)
